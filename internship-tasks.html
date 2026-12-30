@@ -7,6 +7,9 @@
     <title>Internship Tasks — TechBridge</title>
     <link rel="stylesheet" href="style.css">
     <style>
+        /* ===== TASK 4: Interactive Roadmap Styles ===== */
+
+        /* Track Selector */
         .track-selector {
             padding: 80px 0 40px;
             background: var(--white);
@@ -397,6 +400,7 @@
                 <li><a href="programs.html">Programs</a></li>
                 <li><a href="internship.html">Internship</a></li>
                 <li><a href="internship-tasks.html" class="active">Tasks</a></li>
+               <li><a href="challenge-hub.html">Challenge Hub</a></li>
                 <li><a href="community.html">Community</a></li>
                 <li><a href="contact.html">Contact</a></li>
                 <li><a href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" class="btn-apply-nav" target="_blank" rel="noopener noreferrer">Apply Now</a></li>
@@ -465,7 +469,7 @@
         </div>
     </section>
 
-
+    <!-- ===== ROADMAP TIMELINE ===== -->
     <section class="roadmap-timeline">
         <div class="roadmap-container">
             <div class="roadmap-header">
@@ -515,6 +519,7 @@
                         <li><a href="programs.html">Programs</a></li>
                         <li><a href="internship.html">Internship</a></li>
                         <li><a href="internship-tasks.html">Tasks</a></li>
+                       <li><a href="challenge-hub.html">Challenge Hub</a></li>
                         <li><a href="community.html">Community</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
@@ -771,11 +776,11 @@
                 }
             });
 
-        
+            // Render tasks for selected track
             renderTasks(trackKey);
         }
 
-        
+        // Add event listeners to track buttons
         const trackButtons = document.querySelectorAll('.track-btn');
         trackButtons.forEach(btn => {
             btn.addEventListener('click', function() {
@@ -784,6 +789,7 @@
             });
         });
 
+        // Initial render on page load
         renderTasks(currentTrack);
     </script>
 
