@@ -330,37 +330,47 @@
             font-style: italic;
         }
 
-        .view-challenge-btn {
-            width: 100%;
-            padding: 12px 20px;
-            background: var(--white);
-            color: var(--primary);
-            border: 2px solid var(--primary);
-            border-radius: 50px;
-            font-size: 0.9rem;
-            font-weight: 700;
-            cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-        }
+       .view-challenge-btn {
+    background: var(--white);
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 12px 20px;
+    outline: none;
+}
 
-        .view-challenge-btn:hover {
-            background: var(--primary);
-            color: var(--white);
-        }
+.view-challenge-btn:hover {
+    background: var(--primary);
+    color: var(--white);
+    transform: translateY(-2px);
+}
 
-        .view-challenge-btn svg {
-            width: 16px;
-            height: 16px;
-            transition: transform 0.3s;
-        }
+.view-challenge-btn:active {
+    background: var(--primary-dark);
+    color: var(--white);
+    transform: translateY(0);
+}
 
-        .view-challenge-btn:hover svg {
-            transform: translateX(4px);
-        }
+.view-challenge-btn:focus {
+    background: var(--white);
+    color: var(--primary);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(23, 62, 165, 0.2);
+}
+
+.view-challenge-btn:focus:not(:hover) {
+    background: var(--white);
+    color: var(--primary);
+}
 
         /* Empty State */
         .empty-state {
